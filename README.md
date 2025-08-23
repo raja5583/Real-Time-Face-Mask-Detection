@@ -18,9 +18,7 @@ Real-time Face Mask Detection &amp; Social Distancing Monitoring using YOLOv8 an
 * **Frontend:** HTML, CSS, JavaScript, Bootstrap 5
 * **Deployment:** Docker, Gunicorn, Render
 
-<img width="2560" height="1600" alt="Screenshot 2025-08-06 at 10 45 27 pm" src="https://github.com/user-attachments/assets/87c2abfc-4a39-4f67-8cba-518ab685456e" />
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/63277aea-59de-4aeb-9f52-312703d19226" />
-
-<img width="2560" height="1600" alt="Screenshot 2025-08-06 at 10 45 36 pm" src="https://github.com/user-attachments/assets/772435d7-42cc-45bc-baa4-ba3eba52b7ce" />
-
-
+![With Mask](https://github.com/raja5583/Real-Time-Face-Mask-Detection/blob/main/Images/with_mask.jpg?raw=true)
+![Without Mask](https://github.com/raja5583/Real-Time-Face-Mask-Detection/blob/main/Images/without_mask.jpg?raw=true)
+![Incorrect Mask](https://github.com/raja5583/Real-Time-Face-Mask-Detection/blob/main/Images/mask_weared_incorrect.jpg?raw=true)
+![Hand on Mouth](https://github.com/raja5583/Real-Time-Face-Mask-Detection/blob/main/Images/hand_on_mouth.jpg?raw=true)
